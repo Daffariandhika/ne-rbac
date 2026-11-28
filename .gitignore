@@ -45,6 +45,7 @@ server/coverage/
 # Environment files across all apps
 .env
 .env*
+!.env.example
 .env.local
 .env.*.local
 
